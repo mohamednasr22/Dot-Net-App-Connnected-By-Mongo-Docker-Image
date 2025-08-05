@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "5nhKv7Z9plzHox2n8U1+m0dV8Hf4ixcd3a1SZcbOImg=",
+  "Source": "Uers.Docker.API",
+  "BasePath": "_content/Uers.Docker.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
